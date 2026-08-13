@@ -1,0 +1,465 @@
+html_content = '''<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Susil Electricals — Website Content Plan & Copy</title>
+    <style>
+        :root {
+            --primary: #1e293b;
+            --accent: #f59e0b;
+            --accent-light: #fef3c7;
+            --text: #334155;
+            --text-light: #64748b;
+            --border: #e2e8f0;
+            --bg: #f8fafc;
+            --white: #ffffff;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', 'Noto Sans Sinhala', system-ui, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 0;
+        }
+        .container { max-width: 900px; margin: 0 auto; padding: 40px 24px; }
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, #0f172a 100%);
+            color: var(--white);
+            padding: 48px 24px;
+            text-align: center;
+            border-bottom: 4px solid var(--accent);
+        }
+        header h1 { font-size: 2rem; font-weight: 700; margin-bottom: 8px; }
+        header p { opacity: 0.85; font-size: 1.05rem; }
+        .badge {
+            display: inline-block;
+            background: var(--accent);
+            color: #1e293b;
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .section {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 32px;
+            margin: 24px 0;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+            border: 1px solid var(--border);
+        }
+        .section-title {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--accent-light);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .section-number {
+            background: var(--accent);
+            color: #1e293b;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .content-block {
+            background: #f1f5f9;
+            border-left: 4px solid var(--accent);
+            padding: 20px 24px;
+            margin: 16px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .content-block h4 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: var(--text-light);
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        .content-block p, .content-block li {
+            font-size: 1rem;
+            color: var(--text);
+        }
+        .content-block ul { margin-left: 20px; margin-top: 8px; }
+        .content-block li { margin-bottom: 6px; }
+        .si { font-family: 'Noto Sans Sinhala', 'Iskoola Pota', sans-serif; }
+        .highlight {
+            background: var(--accent-light);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 600;
+            color: #92400e;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border: 2px solid var(--accent);
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            margin: 20px 0;
+        }
+        .cta-box strong {
+            display: block;
+            font-size: 1.1rem;
+            color: #92400e;
+            margin-bottom: 6px;
+        }
+        .meta-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: 0.95rem;
+        }
+        .meta-table th, .meta-table td {
+            padding: 12px 16px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+        .meta-table th {
+            background: #f1f5f9;
+            font-weight: 600;
+            color: var(--primary);
+            width: 30%;
+        }
+        .meta-table tr:hover { background: #f8fafc; }
+        .footer-note {
+            text-align: center;
+            padding: 32px;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border);
+            margin-top: 24px;
+        }
+        .service-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 24px;
+            margin: 12px 0;
+        }
+        .service-card h3 {
+            color: var(--primary);
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .service-card p { color: var(--text); font-size: 0.95rem; }
+        .service-card .si { font-size: 1rem; margin-top: 4px; display: block; color: var(--text-light); }
+        @media (max-width: 640px) {
+            .container { padding: 20px 16px; }
+            .section { padding: 24px 20px; }
+            header h1 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="badge">Website Content Plan</div>
+    <h1>💡 Susil Electricals</h1>
+    <p>Complete Copy & Content Strategy — Professional Sinhala-English Bilingual</p>
+</header>
+
+<div class="container">
+
+<!-- SECTION 1: HEADER / NAVIGATION -->
+<div class="section">
+    <div class="section-title">
+        <span class="section-number">1</span>
+        Header / Navigation Bar
+    </div>
+    
+    <table class="meta-table">
+        <tr><th>Logo Text</th><td>💡 <strong>Susil Electricals</strong> 💡</td></tr>
+        <tr><th>Tagline (Sinhala)</th><td class="si">ඔබගේ සියලුම විදුලි අවශ්‍යතා සඳහා විශ්වාසවන්තම සහ කඩිනම් විසඳුම!</td></tr>
+        <tr><th>Tagline (English)</th><td>The most trusted and prompt solution for all your electrical needs!</td></tr>
+        <tr><th>Phone Number</th><td><span class="highlight">📞 077 716 3330</span></td></tr>
+        <tr><th>CTA Button</th><td><span class="highlight">අදම අපව අමතන්න / Call Us Today</span></td></tr>
+    </table>
+
+    <div class="content-block">
+        <h4>Navigation Links (Menu Items)</h4>
+        <ul>
+            <li><strong>මුල් පිටුව</strong> / Home</li>
+            <li><strong>අපගේ සේවාවන්</strong> / Services</li>
+            <li><strong>අපි ගැන</strong> / About Us</li>
+            <li><strong>අමතන්න</strong> / Contact</li>
+        </ul>
+    </div>
+
+    <div class="content-block">
+        <h4>Mobile Menu CTA</h4>
+        <p>Sticky bottom bar or floating action button on mobile:</p>
+        <p style="margin-top:8px; font-size:1.1rem; font-weight:600; color:#1e293b;">📞 077 716 3330</p>
+        <p class="si" style="color:#64748b;">අදම අමතන්න — ක්ෂණික ප්‍රතිචාරයක්</p>
+    </div>
+</div>
+
+<!-- SECTION 2: HERO SECTION -->
+<div class="section">
+    <div class="section-title">
+        <span class="section-number">2</span>
+        Hero Section (Homepage Banner)
+    </div>
+
+    <div class="content-block">
+        <h4>Primary Headline (H1)</h4>
+        <p class="si" style="font-size:1.25rem; font-weight:700; color:#1e293b;">
+            ඔබගේ නිවසට හෝ විශේෂ අවස්ථාවකට — <br>
+            <span style="color:#f59e0b;">විශ්වාසවන්ත, කඩිනම්, උසස් මට්ටමේ විදුලි සේවාවන්</span>
+        </p>
+    </div>
+
+    <div class="content-block">
+        <h4>Secondary Sub-headline</h4>
+        <p class="si">ගෘහස්ථ විදුලි කටයුතු, විදුලි ජනක යන්ත්‍ර (Generators), අලංකාර ආලෝක සැරසිලි සහ විදුලි උපාංග සැපයීම — සියලුම අවශ්‍යතා එකම ස්ථානයකින්.</p>
+        <p style="margin-top:8px; color:#64748b; font-size:0.95rem;">Household electrical work, generator rentals, decorative lighting, and electrical supplies — all from one trusted provider.</p>
+    </div>
+
+    <div class="content-block">
+        <h4>Supporting Text</h4>
+        <p class="si">විවාහ මංගල්‍ය, උත්සව, පවුල් රැස්වීම් හෝ ඔබගේ නිවසේ දෛනික විදුලි අවශ්‍යතා සඳහා අපි සෑමවිටම සූදානම්. අත්දැකීම් බහුල කාර්මික ශිල්පීන්ගේ සේවයෙන් ඔබට උසස්ම තත්ත්වයේ විසඳුම්.</p>
+        <p style="margin-top:8px; color:#64748b; font-size:0.95rem;">Whether it's a wedding, festival, family gathering, or daily household needs — our experienced technicians deliver top-quality solutions every time.</p>
+    </div>
+
+    <div class="cta-box">
+        <strong class="si">අදම අපව අමතන්න — ඔබගේ විදුලි ගැටලුවට ක්ෂණික විසඳුමක්!</strong>
+        <span>Call Us Today — Get an instant solution for your electrical problem!</span>
+        <p style="margin-top:12px; font-size:1.3rem; font-weight:700; color:#1e293b;">📞 077 716 3330</p>
+    </div>
+
+    <div class="content-block">
+        <h4>Trust Indicators (Below CTA)</h4>
+        <ul>
+            <li class="si">✅ වසර ගණනාවක අත්දැකීම් — Years of Experience</li>
+            <li class="si">⚡ ක්ෂණික සේවාව — Prompt Service</li>
+            <li class="si">🛡️ සම්පූර්ණ ආරක්ෂාව — Full Safety Compliance</li>
+            <li class="si">💯 සියයට සියයක් පාරිභෝගික සෑහීම — 100% Customer Satisfaction</li>
+        </ul>
+    </div>
+</div>
+
+<!-- SECTION 3: SERVICES SECTION -->
+<div class="section">
+    <div class="section-title">
+        <span class="section-number">3</span>
+        Services Section — අපගේ සේවාවන්
+    </div>
+
+    <div class="content-block" style="border-left-color:#3b82f6;">
+        <h4>Section Header</h4>
+        <p class="si" style="font-size:1.2rem; font-weight:700;">අපගේ විශේෂිත සේවාවන්</p>
+        <p style="color:#64748b;">Our Specialized Services</p>
+        <p class="si" style="margin-top:8px;">ඔබගේ අවශ්‍යතාවයට ගැලපෙන විදුලි සේවාවන් අපි සපයමු. ගුණාත්මකභාවය සහ විශ්වසනීයත්වය අපගේ ප්‍රමුඛතාවයයි.</p>
+    </div>
+
+    <!-- Service 1: Generators -->
+    <div class="service-card">
+        <h3>⚡ <span class="si">විදුලි ජනක යන්ත්‍ර (Generators)</span></h3>
+        <p class="si"><strong>විදුලි ජනක යන්ත්‍ර කුලියට දීම, ස්ථාපනය සහ නඩත්තුව</strong></p>
+        <p style="margin-top:8px;">Reliable generator rentals, professional setup, and ongoing maintenance for homes, events, and commercial spaces.</p>
+        <p class="si" style="margin-top:10px;">
+            විදුලි බිඳ වැටීම්වලදී හෝ විදුලි සැපයුමක් නොමැති ස්ථානවලදී, අපගේ විදුලි ජනක යන්ත්‍ර සේවාව ඔබට නිවැරදි විසඳුම සපයයි. 
+            අපි විවිධ ධාරිතාවයන්ගෙන් යුත් ජනක යන්ත්‍ර කුලියට දෙමු — පුද්ගලික නිවාස සඳහා සුළු ධාරිතා යන්ත්‍ර සිට විශාල උත්සව සහ වාණිජ ස්ථාන සඳහා බර ධාරිතා යන්ත්‍ර දක්වා. 
+            ස්ථාපනය සිදු කරනු ලබන්නේ අත්දැකීම් බහුල කාර්මික ශිල්පීන් විසිනි.
+        </p>
+        <ul style="margin-top:10px; margin-left:20px; color:#64748b;">
+            <li class="si">කුලියට දීම සහ ප්‍රවාහනය — Rental & Transport</li>
+            <li class="si">වෘත්තීය ස්ථාපනය — Professional Installation</li>
+            <li class="si">හදිසි විදුලි බිඳ වැටීම්වලදී 24/7 සේවාව — 24/7 Emergency Power Support</li>
+            
+        </ul>
+    </div>
+
+    <!-- Service 2: Event Lighting -->
+    <div class="service-card">
+        <h3>✨ <span class="si">අලංකාර විදුලි ආලෝක සැරසිලි (Decorative Lighting)</span></h3>
+        <p class="si"><strong>විවාහ මංගල්‍ය, උත්සව සහ විශේෂ අවස්ථා සඳහා වෘත්තීය ආලෝක සැලසුම්</strong></p>
+        <p style="margin-top:8px;">Professional lighting design and arrangements for weddings, parties, corporate events, and celebrations of all sizes.</p>
+        <p class="si" style="margin-top:10px;">
+            ඔබගේ විවාහ මංගල්‍යය, උපන්දින සැමරුම, පවුල් රැස්වීම හෝ ව්‍යාපාරික උත්සවය තවත් විශිෂ්ටත්වයට පත් කරන්න අපගේ අලංකාර ආලෝක සැරසිලි සේවාවෙනි. 
+            අපි ඔබගේ ස්ථානයේ ගති ස්වභාවය, තේමාව සහ අවශ්‍යතාවයට ගැලපෙන ආකාරයට ආලෝක සැලසුම් සකසමු. 
+            LED ආලෝක,Entrance Arches, Pathway Lighting සහ Custom Lighting Design ඇතුළු සියලුම ආකාරයේ ආලෝක සැරසිලි අපි සපයමු.
+        </p>
+        <ul style="margin-top:10px; margin-left:20px; color:#64748b;">
+            <li class="si">විවාහ මංගල්‍ය ආලෝක සැරසිලි — Wedding Lighting</li>
+            <li class="si">උත්සව සහ පාටි සැරසිලි — Party & Event Lighting</li>
+            <li class="si">ව්‍යාපාරික උත්සව සඳහා Stage Lighting — Corporate Event Stage Lighting</li>
+            <li class="si">අවශ්‍යතාවයට අනුව Custom Designs — Custom Lighting Designs</li>
+        </ul>
+    </div>
+
+<!-- SECTION 4: WHY CHOOSE US / ABOUT US -->
+<div class="section">
+    <div class="section-title">
+        <span class="section-number">4</span>
+        Why Choose Us / About Us — අපි තෝරා ගන්නේ ඇයි?
+    </div>
+
+    <div class="content-block">
+        <h4>Section Header</h4>
+        <p class="si" style="font-size:1.2rem; font-weight:700;">ඇයි Susil Electricals?</p>
+        <p style="color:#64748b;">Why Susil Electricals?</p>
+    </div>
+
+    <div class="content-block">
+        <h4>Introductory Paragraph</h4>
+        <p class="si">
+            Susil Electricals යනු ශ්‍රී ලංකාවේ විදුලි සේවා ක්ෂේත්‍රයේ විශ්වසනීය නාමයකි. 
+            වසර ගණනාවක් පුරා අපි දහස් ගණනක් පාරිභෝගිකයින්ට උසස් තත්ත්වයේ විදුලි සේවාවන් සපයා ඇත. 
+            ගෘහස්ථ විදුලි කටයුතු සිට විශාල උත්සව සැරසිලි දක්වා, අපගේ අත්දැකීම් බහුල කණ්ඩායම සෑම ව්‍යාපෘතියක්ම උපරිම ගුණාත්මකභාවයෙන් සහ කාලසීමාවට සම්පූර්ණ කරයි.
+        </p>
+        <p style="margin-top:10px; color:#64748b;">
+            Susil Electricals is a trusted name in Sri Lanka's electrical services industry. 
+            Over the years, we have served thousands of customers with high-quality electrical solutions. 
+            From household repairs to large-scale event decorations, our experienced team completes every project with the highest standards and on time.
+        </p>
+    </div>
+
+    <div class="content-block">
+        <h4>Key Differentiators — ප්‍රධාන වාසි</h4>
+        <ul>
+            <li>
+                <strong class="si">🛡️ වසර ගණනාවක අත්දැකීම් සහ විශ්වසනීයත්වය</strong><br>
+                <span class="si">වසර ගණනාවක් පුරා අපි ගොඩනගා ගත් විශ්වාසය සහ පළපුරුදුව අපගේ ප්‍රධාන ශක්තියයි.</span><br>
+                <span style="color:#64748b;">Years of proven trust and hands-on experience are our greatest strength.</span>
+            </li>
+            <li style="margin-top:14px;">
+                <strong class="si">⚡ ක්ෂණික ප්‍රතිචාර සහ කඩිනම් සේවාව</strong><br>
+                <span class="si">ඔබගේ විදුලි ගැටලුවට ක්ෂණික විසඳුමක් අවශ්‍යද? අපි ඕනෑම වේලාවක ඔබට සේවය සපයමු.</span><br>
+                <span style="color:#64748b;">Need a quick fix? We respond promptly and work efficiently to minimize downtime.</span>
+            </li>
+            <li style="margin-top:14px;">
+                <strong class="si">🔒 සම්පූර්ණ ආරක්ෂක ප්‍රමිතීන්</strong><br>
+                <span class="si">සියලුම කටයුතු ජාතික විදුලි ආරක්ෂක ප්‍රමිතීන්ට අනුකූලව සිදු කෙරේ. ඔබගේ නිවසේ සහ පවුලේ ආරක්ෂාව අපගේ ප්‍රමුඛතාවයයි.</span><br>
+                <span style="color:#64748b;">All work complies with national electrical safety standards. Your home and family's safety is our top priority.</span>
+            </li>
+            <li style="margin-top:14px;">
+                <strong class="si">📞 24/7 හදිසි සේවාව</strong><br>
+                <span class="si">විදුලි බිඳ වැටීමක්, Short Circuit එකක් හෝ හදිසි ගැටලුවක්? අපි දින 24 පැය 24 ඔබට සේවය සපයමු.</span><br>
+                <span style="color:#64748b;">Power outage, short circuit, or emergency? We're available 24 hours a day, 7 days a week.</span>
+            </li>
+            <li style="margin-top:14px;">
+                <strong class="si">💯 සියයට සියයක් පාරිභෝගික සෑහීම</strong><br>
+                <span class="si">අපගේ සේවාවන්ගෙන් සෑහීමට පත් නොවන පාරිභෝගිකයෙක් නැත. අපගේ වැඩ අවසන් වන තෙක් අපි නිරන්තරයෙන්ම ඔබ සමඟ සිටිමු.</span><br>
+                <span style="color:#64748b;">We stand by our work until you're fully satisfied. No job is complete without your approval.</span>
+            </li>
+            <li style="margin-top:14px;">
+                <strong class="si">💰 සාධාරණ මිල ගණන් සහ විනිවිද භාවය</strong><br>
+                <span class="si">කටයුතු ආරම්භ කිරීමට පෙර පැහැදිලි මිල ගණන් ඉදිරිපත් කරමු. අමතර ගාස්තු නැත.</span><br>
+                <span style="color:#64748b;">Clear, upfront pricing with no hidden charges. You know exactly what you're paying for.</span>
+            </li>
+        </ul>
+    </div>
+</div>
+
+<!-- SECTION 5: CONTACT / FOOTER -->
+<div class="section">
+    <div class="section-title">
+        <span class="section-number">5</span>
+        Contact Section / Footer — අමතන්න
+    </div>
+
+    <div class="content-block">
+        <h4>Section Header</h4>
+        <p class="si" style="font-size:1.2rem; font-weight:700;">අපව අමතන්න</p>
+        <p style="color:#64748b;">Get in Touch</p>
+        <p class="si" style="margin-top:8px;">ඔබගේ විදුලි අවශ්‍යතාවයක් ඇත්ද? අදම අපව අමතන්න. අපි ඔබට හොඳම විසඳුම සපයන්නම්.</p>
+        <p style="color:#64748b; margin-top:4px;">Have an electrical need? Contact us today and we'll provide the best solution.</p>
+    </div>
+
+    <div class="content-block">
+        <h4>Contact Details — සම්බන්ධතා තොරතුරු</h4>
+        <table class="meta-table" style="margin-top:8px;">
+            <tr><th class="si">දුරකථන අංකය</th><td><strong>📞 077 716 3330</strong> <span style="color:#64748b; font-size:0.85rem;">(Click-to-Call)</span></td></tr>
+            <tr><th class="si">හදිසි සේවාව</th><td class="si">24/7 ලබා ගත හැක — Available 24/7</td></tr>
+            <tr><th class="si">ව්‍යාපාරයේ නම</th><td>💡 Susil Electricals</td></tr>
+            <tr><th class="si">සේවා ප්‍රදේශය</th><td class="si">ශ්‍රී ලංකාව පුරා — All Island Service</td></tr>
+        </table>
+    </div>
+
+    <div class="content-block">
+        <h4>Business Hours — ව්‍යාපාරික වේලාවන්</h4>
+        <table class="meta-table" style="margin-top:8px;">
+            <tr><th class="si">සඳුදා – සෙනසුරාදා</th><td class="si">පෙ.ව. 6:00 – ප.ව. 6:00</td></tr>
+            <tr><th class="si">ඉරිදා</th><td class="si">පෙ.ව. 6:00 – ප.ව. 6:00</td></tr>
+            <tr><th class="si">හදිසි සේවාව</th><td class="si">දින 24 පැය 24 — 24/7 Emergency</td></tr>
+        </table>
+    </div>
+
+    <div class="content-block">
+        <h4>Quick Inquiry Form — වේගවත් විමසුම් පෝරමය</h4>
+        <p class="si" style="margin-bottom:12px;">ඔබගේ විදුලි අවශ්‍යතාවය පහතින් විස්තර කර, අපව අමතන්න. අපි ඉක්මනින් ඔබට ප්‍රතිචාර දක්වන්නෙමු.</p>
+        <p style="color:#64748b; margin-bottom:16px;">Describe your electrical need below and we'll get back to you quickly.</p>
+        
+    </div>
+
+    <div class="cta-box">
+        <strong class="si">අදම අපව අමතන්න!</strong>
+        <span>Call Us Today!</span>
+        <p style="margin-top:12px; font-size:1.4rem; font-weight:700; color:#1e293b;">📞 077 716 3330</p>
+        <p class="si" style="color:#92400e; margin-top:4px;">ක්ෂණික ප්‍රතිචාරයක් සඳහා දැන්ම අමතන්න</p>
+    </div>
+
+    <div class="content-block">
+        <h4>Footer Content — පාද සටහන</h4>
+        <p class="si" style="text-align:center; font-size:0.95rem;">
+            © 2026 Susil Electricals. සියලුම හිමිකම් ඇවිරිණි.<br>
+            ඔබගේ සියලුම විදුලි අවශ්‍යතා සඳහා විශ්වාසවන්තම සහ කඩිනම් විසඳුම.<br>
+            <span style="color:#64748b;">The most trusted and prompt solution for all your electrical needs.</span>
+        </p>
+    </div>
+</div>
+
+<!-- SECTION 6: SEO & META TAGS -->
+<div class="section">
+    <div class="section-title">
+        <span class="section-number">6</span>
+        SEO & Meta Content
+    </div>
+
+    <div class="content-block">
+        <h4>Page Title (SEO)</h4>
+        <p><strong>Susil Electricals | විදුලි ජනක යන්ත්‍ර, ආලෝක සැරසිලි & ගෘහස්ථ විදුලි සේවා — 077 716 3330</strong></p>
+    </div>
+
+    <div class="content-block">
+        <h4>Meta Description</h4>
+        <p class="si">Susil Electricals — ශ්‍රී ලංකාවේ විශ්වසනීයම විදුලි සේවා සපයන්නා. විදුලි ජනක යන්ත්‍ර කුලියට දීම, අලංකාර ආලෝක සැරසිලි, විදුලි උපාංග සැපයීම සහ ගෘහස්ථ විදුලි නඩත්තුව. අදම අමතන්න 077 716 3330.</p>
+        <p style="margin-top:8px; color:#64748b;">Susil Electricals — Sri Lanka's most trusted electrical service provider. Generator rentals, decorative lighting, electrical supplies & household maintenance. Call 077 716 3330 today.</p>
+    </div>
+
+    <div class="content-block">
+        <h4>Keywords</h4>
+        <p class="si">
+            විදුලි ජනක යන්ත්‍ර කුලියට දීම, අලංකාර විදුලි ආලෝක සැරසිලි, විදුලි පහන් සැපයීම, ගෘහස්ථ විදුලි නඩත්තුව, 
+            Generator rental Sri Lanka, Wedding lighting Sri Lanka, Electrical supplies, House wiring Sri Lanka, 
+            Emergency electrician, 24/7 electrical service, Susil Electricals, විදුලි සේවා ශ්‍රී ලංකාව
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
+
+
+
+
